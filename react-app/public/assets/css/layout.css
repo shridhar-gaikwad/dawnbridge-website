@@ -78,14 +78,14 @@
 .split {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-6);
+  gap: var(--space-5);
   align-items: center;
 }
 
 @media (min-width: 64em) {
   .split {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--space-10);
+    gap: var(--space-8);
   }
 
   .split--wide-left {
@@ -103,11 +103,11 @@
 
 /* ---------- Vertical rhythm after a section head ---------- */
 .stack-top {
-  margin-top: var(--space-6);
+  margin-top: var(--space-4);
 }
 
 @media (min-width: 64em) {
   .stack-top {
-    margin-top: var(--space-8);
+    margin-top: var(--space-6);
   }
 }

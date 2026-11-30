@@ -4,17 +4,28 @@ const audiences = [
   {
     title: 'Established consultancies',
     text: 'Expand into new cities, add services and grow your enrolments with a team that extends your reach.',
-    icon: <path d="M3 17l6-6 4 4 8-8M15 7h6v6" />,
+    icon: <path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6" />,
   },
   {
     title: 'New entrepreneurs',
     text: 'Start a study abroad business from scratch, without building the brand, marketing and sales engine alone.',
-    icon: <path d="M9 18h6M10 22h4M12 2a7 7 0 00-4 12.7V17h8v-2.3A7 7 0 0012 2z" />,
+    icon: (
+      <>
+        <path d="M12 1v2" />
+        <path d="M4.5 4.5l1.4 1.4" />
+        <path d="M19.5 4.5l-1.4 1.4" />
+        <path d="M3 10h2" />
+        <path d="M19 10h2" />
+        <path d="M9 17h6" />
+        <path d="M10 21h4" />
+        <path d="M12 6a5 5 0 00-3 9v2h6v-2a5 5 0 00-3-9z" />
+      </>
+    ),
   },
   {
     title: 'Universities and schools',
     text: 'Place a dedicated representative in India, or build a career guidance department inside your school.',
-    icon: <path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6" />,
+    icon: <path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 12 1.5 12 0v-4.5" />,
   },
 ];
 
