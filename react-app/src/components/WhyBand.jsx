@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ArrowIcon, QuoteMarkIcon } from './icons';
 import { useReveal } from '../hooks/useReveal';
 import { asset } from '../lib/asset';
@@ -44,10 +45,10 @@ function WhyBand() {
         </ul>
 
         <div className="btn-group why-band__actions">
-          <a className="btn btn--primary" href="contact.html">
+          <Link className="btn btn--primary" to="/contact">
             Talk to Our Team
             <ArrowIcon className="btn__icon" />
-          </a>
+          </Link>
         </div>
       </div>
     </section>

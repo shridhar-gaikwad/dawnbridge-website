@@ -6,31 +6,30 @@ import { useReveal } from '../hooks/useReveal';
 // from the markup that displays it.
 const stats = [
   {
-    value: '15+ Years',
-    label: 'of leadership in corporate management and international education',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <circle cx="12" cy="8" r="6" />
-        <path d="M8.2 13.9L7 22l5-3 5 3-1.2-8.1" />
-      </svg>
-    ),
-  },
-  {
-    value: '7 Countries',
-    label: 'of university partners, from the UK to Australia',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <circle cx="12" cy="12" r="10" />
-        <path d="M2 12h20M12 2a15 15 0 010 20 15 15 0 010-20" />
-      </svg>
-    ),
-  },
-  {
-    value: '3 Models',
-    label: 'Business accelerator, in-country representation and career guidance',
+    value: '3',
+    label: 'service models',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+      </svg>
+    ),
+  },
+  {
+    value: '7',
+    label: 'school grades covered, 6 to 12',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M12 3l9 5-9 5-9-5 9-5z" />
+        <path d="M4 10v6c0 1.5 16 1.5 16 0v-6" />
+      </svg>
+    ),
+  },
+  {
+    value: '1',
+    label: 'partner, end to end',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1" />
       </svg>
     ),
   },

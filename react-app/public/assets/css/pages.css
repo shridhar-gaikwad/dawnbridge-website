@@ -326,6 +326,25 @@
 
 
 /* ==========================================================================
+   SECTION: Contact  →  <Contact info form />
+   ========================================================================== */
+.contact-info {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+}
+
+.contact-card--accent {
+  background-color: var(--color-accent-soft);
+  border-color: var(--blue-200);
+}
+
+.contact-form-title {
+  margin-bottom: var(--space-4);
+}
+
+
+/* ==========================================================================
    SECTION: Founder  →  <Founder name role bio quote stats previousTeams />
    ========================================================================== */
 .founder__media {

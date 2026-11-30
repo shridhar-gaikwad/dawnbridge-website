@@ -23,19 +23,19 @@ function SiteFooter() {
             </h2>
             <ul className="site-footer__list" role="list">
               <li>
-                <a className="site-footer__link" href="study-abroad-business-accelerator.html">
+                <Link className="site-footer__link" to="/study-abroad-business-accelerator">
                   Business Accelerator
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="site-footer__link" href="in-country-representation.html">
+                <Link className="site-footer__link" to="/in-country-representation">
                   In-Country Representation
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="site-footer__link" href="career-guidance-department.html">
-                  Career Guidance
-                </a>
+                <Link className="site-footer__link" to="/student-futures-department">
+                  Student Futures Department
+                </Link>
               </li>
             </ul>
           </nav>
@@ -56,9 +56,9 @@ function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <a className="site-footer__link" href="contact.html">
+                <Link className="site-footer__link" to="/contact">
                   Contact
-                </a>
+                </Link>
               </li>
             </ul>
           </nav>
@@ -75,9 +75,9 @@ function SiteFooter() {
                 <span className="site-footer__text">[PLACEHOLDER] Phone</span>
               </li>
               <li>
-                <a className="site-footer__link" href="contact.html">
+                <Link className="site-footer__link" to="/contact">
                   Book a free consultation
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

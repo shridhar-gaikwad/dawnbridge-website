@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ArrowIcon, CheckIcon } from './icons';
 import { useReveal } from '../hooks/useReveal';
 import { asset } from '../lib/asset';
@@ -38,10 +39,10 @@ function ServiceCard({ service }) {
           <p className="service-card__best">
             <strong>Best for:</strong> {service.best}
           </p>
-          <a className="service-card__link" href={service.link.href}>
+          <Link className="service-card__link" to={service.link.href}>
             {service.link.label}
             <ArrowIcon />
-          </a>
+          </Link>
         </div>
       </article>
     </li>

@@ -108,9 +108,9 @@ function SiteHeader() {
                 </NavLink>
               </li>
               <li>
-                <a className="primary-nav__link" href="study-abroad-business-accelerator.html" onClick={() => closeMenu(false)}>
+                <NavLink className="primary-nav__link" to="/study-abroad-business-accelerator" onClick={() => closeMenu(false)}>
                   Business Accelerator
-                </a>
+                </NavLink>
               </li>
               <li>
                 <NavLink className="primary-nav__link" to="/services" onClick={() => closeMenu(false)}>
@@ -118,9 +118,9 @@ function SiteHeader() {
                 </NavLink>
               </li>
             </ul>
-            <a className="btn btn--primary btn--sm primary-nav__cta" href="contact.html" onClick={() => closeMenu(false)}>
+            <Link className="btn btn--primary btn--sm primary-nav__cta" to="/contact" onClick={() => closeMenu(false)}>
               Talk to Us
-            </a>
+            </Link>
           </nav>
         </div>
       </div>
