@@ -117,6 +117,11 @@ function SiteHeader() {
                   Services
                 </NavLink>
               </li>
+              <li>
+                <NavLink className="primary-nav__link" to="/#founder" onClick={() => closeMenu(false)}>
+                  Founder
+                </NavLink>
+              </li>
             </ul>
             <Link className="btn btn--primary btn--sm primary-nav__cta" to="/contact" onClick={() => closeMenu(false)}>
               Talk to Us
