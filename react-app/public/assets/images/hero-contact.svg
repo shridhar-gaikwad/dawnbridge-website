@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+  <!-- Contact hero background: a question resolved into a reply and a sent, confirmed message (original artwork) -->
+  <defs>
+    <linearGradient id="con-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2A3B"/>
+      <stop offset=".55" stop-color="#134B69"/>
+      <stop offset="1" stop-color="#1F6E98"/>
+    </linearGradient>
+    <radialGradient id="con-glow" cx="1220" cy="420" r="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4FB3E8" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#4FB3E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="con-reply" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7CC6EE" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#7CC6EE" stop-opacity=".2"/>
+    </linearGradient>
+    <pattern id="con-grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#F2F5F7" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#con-bg)"/>
+  <rect width="1600" height="900" fill="url(#con-grid)"/>
+  <rect width="1600" height="900" fill="url(#con-glow)"/>
+
+  <!-- Your question -->
+  <g>
+    <rect x="900" y="250" width="300" height="200" rx="28" fill="none" stroke="#F2F5F7" stroke-opacity=".65" stroke-width="3"/>
+    <path d="M955 450L900 450 862 500Z" fill="none" stroke="#F2F5F7" stroke-opacity=".65" stroke-width="3" stroke-linejoin="round"/>
+    <text x="1050" y="378" font-family="Arial, Helvetica, sans-serif" font-size="110" font-weight="800"
+      fill="#F2F5F7" fill-opacity=".8" text-anchor="middle">?</text>
+  </g>
+
+  <!-- Dashed line from the question to our reply -->
+  <path d="M1140 470Q1210 500 1240 545" fill="none" stroke="#7CC6EE" stroke-opacity=".8" stroke-width="2.5" stroke-dasharray="4 9" stroke-linecap="round"/>
+
+  <!-- Our reply, with a clear answer -->
+  <g>
+    <rect x="1130" y="430" width="300" height="160" rx="24" fill="url(#con-reply)" stroke="#DCEAF2" stroke-opacity=".7" stroke-width="2.5"/>
+    <path d="M1195 590L1140 590 1105 635Z" fill="url(#con-reply)" stroke="#DCEAF2" stroke-opacity=".7" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M1210 505l32 32 64-72" fill="none" stroke="#0B2A3B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1210 505l32 32 64-72" fill="none" stroke="#F2F5F7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- A conversation that gets sent and confirmed -->
+  <path d="M1360 605Q1420 650 1455 700" fill="none" stroke="#F2F5F7" stroke-opacity=".4" stroke-width="2" stroke-dasharray="3 8" stroke-linecap="round"/>
+
+  <g fill="none" stroke="#F2F5F7" stroke-opacity=".85" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="1380" y="700" width="170" height="112" rx="10"/>
+    <path d="M1380 706l85 62 85-62"/>
+  </g>
+  <circle cx="1538" cy="706" r="20" fill="#7CC6EE"/>
+  <path d="M1529 706l6 7 13-15" fill="none" stroke="#0B2A3B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- New-enquiry ping -->
+  <g fill="none" stroke="#F2F5F7" stroke-opacity=".3" stroke-width="2">
+    <circle cx="1270" cy="250" r="10"/>
+    <circle cx="1270" cy="250" r="24"/>
+    <circle cx="1270" cy="250" r="38"/>
+  </g>
+
+  <!-- Keyword tags -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#F2F5F7" fill-opacity=".55" text-anchor="middle">
+    <g fill="none" stroke="#F2F5F7" stroke-opacity=".3" stroke-width="1.5">
+      <rect x="860" y="190" width="104" height="34" rx="6"/>
+      <rect x="1420" y="520" width="112" height="34" rx="6"/>
+      <rect x="1000" y="770" width="112" height="34" rx="6"/>
+    </g>
+    <text x="912" y="213">ENQUIRE</text>
+    <text x="1476" y="543">RESPOND</text>
+    <text x="1056" y="793">RESOLVE</text>
+  </g>
+</svg>
