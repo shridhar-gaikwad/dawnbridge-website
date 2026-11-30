@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ArrowIcon } from './icons';
 import { useReveal } from '../hooks/useReveal';
 import { asset } from '../lib/asset';
@@ -8,6 +9,7 @@ import { asset } from '../lib/asset';
 function CtaBand({
   title = "Let's build your education business in India.",
   text = 'Tell us where you are and where you want to go. In a free, no-obligation conversation we will explain how our models work and which one fits you.',
+  buttonLabel = 'Book a Free Consultation',
   flushTop = false,
 }) {
   const revealRef = useReveal();
@@ -24,10 +26,10 @@ function CtaBand({
             <p className="cta-band__text">{text}</p>
           </div>
           <div className="btn-group">
-            <a className="btn btn--white" href="contact.html">
-              Book a Free Consultation
+            <Link className="btn btn--white" to="/contact">
+              {buttonLabel}
               <ArrowIcon className="btn__icon" />
-            </a>
+            </Link>
           </div>
         </div>
       </div>

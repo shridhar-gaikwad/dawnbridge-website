@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ArrowIcon, CheckIcon } from './icons';
 import { asset } from '../lib/asset';
 
@@ -32,13 +33,13 @@ function Hero() {
           </p>
 
           <div className="btn-group hero__actions">
-            <a className="btn btn--white" href="contact.html">
-              Book a Free Consultation
+            <a className="btn btn--white" href="#services">
+              Explore Our Services
               <ArrowIcon className="btn__icon" />
             </a>
-            <a className="btn btn--outline-light" href="#services">
-              Explore Our Services
-            </a>
+            <Link className="btn btn--outline-light" to="/contact">
+              Talk to Our Team
+            </Link>
           </div>
 
           {/* .map() instead of writing the same <li> three times. Each item
