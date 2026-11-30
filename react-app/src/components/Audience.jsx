@@ -1,14 +1,18 @@
+import { Link } from 'react-router-dom';
+import { ArrowIcon } from './icons';
 import { useReveal } from '../hooks/useReveal';
 
 const audiences = [
   {
     title: 'Established consultancies',
     text: 'Expand into new cities, add services and grow your enrolments with a team that extends your reach.',
+    link: { href: '/study-abroad-business-accelerator', label: 'Explore the Accelerator' },
     icon: <path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6" />,
   },
   {
     title: 'New entrepreneurs',
     text: 'Start a study abroad business from scratch, without building the brand, marketing and sales engine alone.',
+    link: { href: '/study-abroad-business-accelerator', label: 'Explore the Accelerator' },
     icon: (
       <>
         <path d="M12 1v2" />
@@ -25,6 +29,7 @@ const audiences = [
   {
     title: 'Universities and schools',
     text: 'Place a dedicated representative in India, or build a career guidance department inside your school.',
+    link: { href: '/services', label: 'Explore Services' },
     icon: <path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 12 1.5 12 0v-4.5" />,
   },
 ];
@@ -34,7 +39,7 @@ function AudienceCard({ audience }) {
 
   return (
     <li className="reveal" ref={revealRef}>
-      <article className="audience">
+      <Link className="audience" to={audience.link.href}>
         <span className="icon-tile">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             {audience.icon}
@@ -42,7 +47,11 @@ function AudienceCard({ audience }) {
         </span>
         <h3>{audience.title}</h3>
         <p className="audience__text">{audience.text}</p>
-      </article>
+        <span className="audience__link">
+          {audience.link.label}
+          <ArrowIcon />
+        </span>
+      </Link>
     </li>
   );
 }
