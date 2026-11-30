@@ -37,7 +37,7 @@ function ServicesPage() {
       <section className="hero hero--page theme-dark" aria-labelledby="hero-title">
         <img
           className="hero__bg"
-          src={asset('assets/images/hero-growth.svg')}
+          src={asset('assets/images/hero-services.svg')}
           width="1600"
           height="900"
           alt=""

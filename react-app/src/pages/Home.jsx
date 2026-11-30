@@ -5,7 +5,7 @@ import Services from '../components/Services';
 import HowWeWork from '../components/HowWeWork';
 import WhyBand from '../components/WhyBand';
 import Founder from '../components/Founder';
-import Testimonials from '../components/Testimonials';
+import Faq from '../components/Faq';
 import CtaBand from '../components/CtaBand';
 
 // Header, <main>, and footer now live in Layout.jsx - this is just the
@@ -20,7 +20,7 @@ function Home() {
       <HowWeWork />
       <WhyBand />
       <Founder />
-      <Testimonials />
+      <Faq />
       <CtaBand />
     </>
   );
