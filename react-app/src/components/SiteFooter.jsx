@@ -72,9 +72,6 @@ function SiteFooter() {
                 </a>
               </li>
               <li>
-                <span className="site-footer__text">[PLACEHOLDER] Phone</span>
-              </li>
-              <li>
                 <Link className="site-footer__link" to="/contact">
                   Book a free consultation
                 </Link>
@@ -85,7 +82,6 @@ function SiteFooter() {
 
         <div className="site-footer__legal">
           <p>&copy; 2026 DawnBridge Strategies. All rights reserved.</p>
-          <p>[PLACEHOLDER] Privacy Policy &middot; Terms</p>
         </div>
       </div>
     </footer>

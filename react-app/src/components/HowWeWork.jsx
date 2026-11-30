@@ -1,5 +1,6 @@
 import { useReveal } from '../hooks/useReveal';
 import { asset } from '../lib/asset';
+import AccordionItem from './AccordionItem';
 
 const steps = [
   {
@@ -33,17 +34,9 @@ function HowWeWork() {
             <p className="section-head__lead">One partner covering everything it takes to launch and grow.</p>
           </div>
 
-          {/* <details> keeps its own open/closed state in the browser, just
-              like it did in plain HTML - React doesn't need to manage it. */}
           <div className="accordion how__accordion">
             {steps.map((step) => (
-              <details className="accordion__item" open={step.open} key={step.title}>
-                <summary className="accordion__summary">
-                  <h3 className="accordion__title">{step.title}</h3>
-                  <span className="accordion__icon" aria-hidden="true"></span>
-                </summary>
-                <p className="accordion__panel">{step.text}</p>
-              </details>
+              <AccordionItem title={step.title} text={step.text} defaultOpen={step.open} key={step.title} />
             ))}
           </div>
         </div>
