@@ -1,0 +1,7 @@
+# Block direct web access to DB credential files
+<FilesMatch "^db-config(\.sample)?\.php$">
+    Require all denied
+</FilesMatch>
+
+# Serve the custom 404 page with a real 404 HTTP status (avoids "soft 404" in search engines)
+ErrorDocument 404 /404.html

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /send-mail.php
+Disallow: /db-config.php
+Disallow: /db-config.sample.php
+
+Sitemap: https://dawnbridgestrategies.com/sitemap.xml
