@@ -1171,6 +1171,7 @@ html{scroll-padding-top:5.2rem}
 }
 body.t-page .hero,body.t-page .phero{min-height:0!important;display:block;margin-top:-76px;padding-block:8rem 3rem!important}
 body.t-page main>section:not(.hero){padding-block:clamp(2rem,5vw,3.2rem)}
+body.t-page .hero+section:not(.acc-hero):not(.inc-hero):not(.sf-hero):not(.phero){padding-top:0!important}
 
 /* ---- pass 14: one paragraph style everywhere (matches the intro "lead" text) ---- */
 :root{--p-size:clamp(1rem,.9vw + .5rem,1.2rem)}
